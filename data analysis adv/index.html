@@ -1,0 +1,97 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entry Test - Data Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <body class="bg-logo">
+    <div class="content">
+    </div>
+</body>
+
+
+    <div class="header">
+    <img src="ChatGPT Image Dec 5, 2025, 06_49_33 AM.png" class="logo" alt="Logo">
+    <h1 class="site-name">AL QURAN ACADEMY</h1>
+</div>
+
+
+  <div class="container">
+
+           <div class="card">
+    
+
+    <label for="name">Name : </label>
+    <input id="name" type="text" placeholder="Enter Your Name" />
+      
+    <label for="age">Age : </label>
+    <input id="age" type="number" placeholder="Age" min="1" max="120" />
+
+            </div>
+
+      <h1>Data Analysis (Advance) - Entry Test</h1>
+      <p class="sub">Select the correct answer. Only one attempt allowed.</p>
+
+      <div id="quizBox"></div>
+
+      <div id="resultBox">Score: 0/30</div>
+    
+  
+      
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATA ANALYSIS- ADVANCED</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="quizForm">
+        <div class="header">
+            <img src="ChatGPT Image Dec 5, 2025, 06_49_33 AM.png" class="logo" alt="Logo">
+            <h1 class="site-name">AL QURAN ACADEMY</h1>
+        </div>
+
+        <div class="container">
+
+            <div class="card">
+                <label for="name">Name : </label>
+                <input id="name" name="studentName" type="text" placeholder="Enter Your Name" required />
+                
+                <label for="age">Age : </label>
+                <input id="age" name="age" type="number" placeholder="Age" min="1" max="120" />
+                
+                <input id="course" name="course" type="hidden" value="DA ADVANCED" /> 
+                
+                <input id="finalScore" name="finalScore" type="hidden" value="0" />
+            </div>
+
+            <h1>Data Analysis (Advance) - Entry Test</h1>
+            <p class="sub">Select the correct answer. Only one attempt allowed.</p>
+
+            <div id="quizBox"></div>
+
+            <div id="resultBox">Score: 0/30</div>
+            
+            <div style="text-align: center; margin: 20px 0;">
+                <button type="submit" id="submitButton" class="submit-btn" disabled>Submit Results</button>
+            </div>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
